@@ -1,12 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:16:18.126Z",
+  "generatedAt": "2026-12-24T07:26:54.325Z",
   "title": "KLucenの启示录",
   "url": "https://www.klucen.cn/",
   "feedUrl": "https://www.klucen.cn/rss.xml",
-  "itemCount": 60,
-  "latestDate": "2026-11-23T00:56:00.000Z",
+  "itemCount": 61,
+  "latestDate": "2026-12-24T03:32:00.000Z",
   "items": [
+    {
+      "title": "人，该怎样度过一生？",
+      "url": "https://www.klucen.cn/posts/how-should-we-live-a-life.html/",
+      "date": "2026-12-24T03:32:00.000Z"
+    },
     {
       "title": "第 10 章 多 Agent 协作：人多不一定力量大",
       "url": "https://www.klucen.cn/posts/agentbook/10-%E5%A4%9Aagent%E5%8D%8F%E4%BD%9C/",
@@ -16,11 +21,6 @@
       "title": "第 9 章 Agent 的持续进化：会改自己，才算真的会学",
       "url": "https://www.klucen.cn/posts/agentbook/09-%E6%8C%81%E7%BB%AD%E8%BF%9B%E5%8C%96/",
       "date": "2026-11-23T00:52:00.000Z"
-    },
-    {
-      "title": "第 8 章 模型后训练：把经验写进参数里",
-      "url": "https://www.klucen.cn/posts/agentbook/08-%E5%90%8E%E8%AE%AD%E7%BB%83/",
-      "date": "2026-11-23T00:48:00.000Z"
     }
   ],
   "complete": true,
